@@ -170,14 +170,11 @@ My basic problem with Bind9 named configuration style is that both lower-case
 and mixed-case are used and supported, so I had a choice between:
 
 * Choice A
-
-** Vim keywords are forced in mixed-case mode
-** Regex patterns are selectively forced into lower-case mode
-
+* * Vim keywords are forced in mixed-case mode
+* * Regex patterns are selectively forced into lower-case mode
 * Choice B
-
-** Vim keywords are forced lower-case
-** Regex patterns are selectively mixed-case
+* * Vim keywords are forced lower-case
+* * Regex patterns are selectively mixed-case
 
 Lucky for me, I pre-mapped out all the BNF syntaxes for this Bind9 named
 configuration.   And majority of its BNF static text pattern were 
