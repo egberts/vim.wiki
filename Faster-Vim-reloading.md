@@ -1,10 +1,3 @@
-title: Vim Syntax Development: A Faster Reloading of Syntax File
-date: 2020-04-01 10:45
-status: published
-tags: vim, syntax, debugging
-category: HOWTO
-summary: How to reload Vim syntax file faster.
-
 This blog is one of a series of HOWTOs for debugging of Vim syntax development.
 
 Development Setup
