@@ -1,13 +1,3 @@
-title: Vim Syntax File Layout NEW
-date: 2020-04-02 17:35
-status: published
-tags: vim, syntax, file layout
-category: research
-summary: How to organize a Vim syntax file used in highlighting.
-
-DRAFT DRAFT DRAFT
-=================
-
 So you want to tackle a new text language and create your very own
 Vim syntax highlighting.  
 
@@ -295,20 +285,20 @@ Couple that with over 16 top-level keywords. Too much typing.
 
 Let us make a table, a secton table:
 
-[jtable]
-Annocated letter(s), top-level Bind statement section
-A, `acl`
-C, `controls`
-Ch, `channels`
-K, `keys`
-M, `masters`
-Mk, `managed-keys`
-O, `options`
-S, `server`
-T, `trusted-keys`
-V, `view`
-Z, `zone`
-[/jtable]
+
+| Annocated letter(s) | top-level Bind statement section |
+|---|---|
+| A | `acl` |
+| C | `controls` |
+| Ch | `channels` |
+| K | `keys` |
+| M | `masters` |
+| Mk | `managed-keys` |
+| O | `options` |
+| S | `server` |
+| T | `trusted-keys` |
+| V | `view` |
+| Z | `zone` |
 
 Majority of Bind9 options are found in multiple sections, listed above.
 
