@@ -1,3 +1,3 @@
 Welcome to the vim wiki!
 
-[Vim debugging]
+[[Vim debugging]]
