@@ -162,7 +162,7 @@ where your cursor is currently at within your `named.conf` file.
 For our first F10 keypress, let's move the cursor to an empty line 
 with no highlighting done (see screen below):
 
-![Initial session](/images/vim-syntax-bind-name-first-debug.png){: width="640" height="480" title="Vim syntax bind-named.vim file; initial view" }
+![Initial session](https://egbert.net/images/vim-syntax-bind-name-first-debug.png){: width="640" height="480" title="Vim syntax bind-named.vim file; initial view" }
 
 then press F10, and the status bar (at the bottom of 2nd terminal 
 screen) comes alive with information showing as:
@@ -177,13 +177,13 @@ system's syntax files found a syntax match to where your cursor is at.
 Let's move the cursor around a bit more, until the cursor is over a
 yellow-highlighted word `acl`, a well-known Bind9 keyword: 
 
-![Initial Screen](/images/vim-syntax-bind-name-first-debug-F10.png){: width="640" height="480" title="Vim syntax file bind-named.vim: positioning over 'acl' keyword" }
+![Initial Screen](https://egbert.net/images/vim-syntax-bind-name-first-debug-F10.png)
 
 then press F10 again:
 
 You get this:
 
-![After Screen](/images/vim-syntax-bind-name-first-debug-F10-after.png){: width="640" height="480" title="Vim syntax file bind-named.vim: after pressing F10 key" }
+![After Screen](https://egbert.net/images/vim-syntax-bind-name-first-debug-F10-after.png)
 
 ```console
 hi<namedStmtKeyword> trans<namedStmtKeyword> lo<Statement>
