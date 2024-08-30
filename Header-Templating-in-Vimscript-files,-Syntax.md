@@ -1,9 +1,12 @@
 ```haskell
 " quit if terminal is a black and white
+"
 if &t_Co == 0
   finish
 endif
+
 " quit when a syntax file was already loaded
+"
 if version < 600
   syntax clear
 elseif !exists('main_syntax')
@@ -16,6 +19,7 @@ endif
 syn case match
 
 " iskeyword severly impacts '\<' and '\>' atoms
+"
 setlocal iskeyword=.,48-58,A-Z,a-z,\_,\/,-
 setlocal isident=.,48-58,A-Z,a-z,\_,\/,-
 
@@ -23,6 +27,7 @@ let s:cpo_save = &cpo
 set cpo&vim  " Line continuation '\' at EOL is used here
 
 " syn sync match nftablesSync grouphere NONE \"^(table|chain|set)\"
+"
 syn sync fromstart
 
 let s:save_cpo = &cpoptions
@@ -30,7 +35,7 @@ set cpoptions-=C
 
 
 """""""""""""""""""""" SYNTAX BEGIN """"""""""""""""""""""""""""
-hi link nft_Cmd Command  " Command is a built-in color
+hi link nft_Cmd Command  " Command is a built-in color"
 syntax match "\vtable" skipwhite
 
 """""""""""""""""""""" END OF SYNTAX """"""""""""""""""""""""""""
