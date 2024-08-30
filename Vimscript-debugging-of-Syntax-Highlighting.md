@@ -1,10 +1,3 @@
-title: Debugging Bind9 syntax file of Vim
-date: 2020-03-28 17:49
-modified: 2020-04-03 12:06
-status: published
-tags: bind9, dns, vim, syntax, PCRE, highlight
-category: HOWTO
-summary: How to debug Vim syntax file while incorporating a new syntax.
 
 Debugging Vim Syntax File
 =========================
