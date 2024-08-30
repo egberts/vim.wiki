@@ -6,3 +6,4 @@ Welcome to the vim wiki!
 * [[Auto-Generating Vim syntax file]]
 * [[Virtualizing Vimscript]]
 * [[Header Templating in Vimscript files]]
+* [[Header Templating in Vimscript files, Syntax]]
