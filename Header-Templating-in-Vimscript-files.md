@@ -1,4 +1,4 @@
-An example of Vimscript header:
+The prevailing template header (from what I've gathered) for a Vimscript file:
 
 ```haskell
 " Vim syntax file for nftables configuration file
