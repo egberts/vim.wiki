@@ -2,3 +2,4 @@ Welcome to the vim wiki!
 
 * [[Vim debugging]]
 * [[Faster Vim reloading]]
+* [[Layout of Vim syntax file (new)]]
