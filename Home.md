@@ -1,4 +1,4 @@
 Welcome to the vim wiki!
 
-[[Vim debugging]]
-[[Faster Vim reloading]]
+* [[Vim debugging]]
+* [[Faster Vim reloading]]
