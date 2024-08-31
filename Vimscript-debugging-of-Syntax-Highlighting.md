@@ -21,6 +21,8 @@ Preparing Your Home Settings
 
 I use Dr. Chip [`hilinks.vim`](https://github.com/kergoth/vim-hilinks) to support my debugging effort during this Vim syntax development.
 
+Copy the `plugin/hilinks.vim` into your `$HOME/.vim/plugin` directory.  Restart your `vim` editor.
+
 Starting Out Debugging
 ----------------------
 
