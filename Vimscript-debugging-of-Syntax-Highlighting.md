@@ -164,7 +164,7 @@ where your cursor is currently at within your `named.conf` file.
 For our first F10 keypress, let's move the cursor to an empty line 
 with no highlighting done (see screen below):
 
-![Initial session](https://egbert.net/images/vim-syntax-bind-name-first-debug.png){: width="640" height="480" title="Vim syntax bind-named.vim file; initial view" }
+![Initial session](https://egbert.net/images/vim-syntax-bind-name-first-debug.png)
 
 then press F10, and the status bar (at the bottom of 2nd terminal 
 screen) comes alive with information showing as:
