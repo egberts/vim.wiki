@@ -470,6 +470,16 @@ by executing:
 :HLTm
 ```
 
+A deeper alternative would be to use `:HLTX!`, a table is given below of available `:HL` commands:
+
+| command | description
+|---|---|
+| `:HLT`  | same as `\hlt`, but in a command format. |
+| `:HLT!` | same as `\hlt`, but will execute on every CursorMoved event, so one can see the highlighting trace and syntax stack as one moves the cursor.  The next `:HLT!` will toggle this mode off.<p>May enable mouse-based balloons, too (see `:help hilinks-beval`). |
+| `:HLTm` | same as :HLT! (provided so AsNeeded can trigger off it) |
+| `:HLTX` | like `:HLT`, but also converts the colors into an xterm-256-color index |
+| `:HLTX!` | like `:HLT!`, but also converts the colors into an xterm-256-color index |
+
 The status bar then comes alive with:
 
 ```console
