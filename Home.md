@@ -9,3 +9,4 @@ Welcome to the vim wiki!
 * [[Header Templating in Vimscript files, Syntax]]
 * [[Steps to debugging a Vimscript configuration (vimrc) file]]
 * [[Colorscheme]]
+* [[Diagramming Vimscript]]
