@@ -3,6 +3,12 @@ Look at
 ```
 :edit $VIMRUNTIME/colors/README.txt
 ```
+
+To test your color setup, a file has been included in the Vim [distribution](https://vimdoc.sourceforge.net/htmldoc/intro.html#distribution).
+To use it, execute this command:
+```
+   :runtime syntax/colortest.vim
+```
 # Default Logic
 
 This is an excerpt of the default.vim that Vim uses when there are no .vimrc available:
