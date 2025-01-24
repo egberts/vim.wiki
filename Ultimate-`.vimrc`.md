@@ -28,12 +28,6 @@ filetype indent plugin on
 " Enable Omnicomplete features
 set omnifunc=syntaxcomplete#Complete
 
-if has('nvim')
-    " NeoVim Vim specific commands
-else
-    " Standard Vim specific commands
-endif
-
 " set the runtime path to include Vundle and initialize
 set rtp+=~/.vim/bundle/Vundle.vim
 call vundle#begin()
